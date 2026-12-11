@@ -17,7 +17,7 @@ static void play(const Dictionary *dict, Scores *scores) {
     int length, result;
 
     while (1) {
-        printf("\nДлина слова (4, 5, 6; 0 — назад): ");
+        printf("\nДлина слова (4, 5, 6; 0 - назад): ");
         fflush(stdout);
         result = read_line(stdin, line, sizeof(line));
         if (result == 0 || (result == 1 && strcmp(line, "0") == 0)) return;
@@ -31,7 +31,7 @@ static void play(const Dictionary *dict, Scores *scores) {
     ui_board(&game);
     ui_keyboard(&game);
     while (!game_finished(&game)) {
-        printf("\nПопытка %d/%d (0 — назад): ", game.count + 1, MAX_ATTEMPTS);
+        printf("\nПопытка %d/%d (0 - назад): ", game.count + 1, MAX_ATTEMPTS);
         fflush(stdout);
         result = read_line(stdin, line, sizeof(line));
         if (result == 0 || (result == 1 && strcmp(line, "0") == 0)) {
