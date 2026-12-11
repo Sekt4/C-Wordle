@@ -14,7 +14,7 @@
 
 
 
-![Wordle](lab10\screenshots\photo_2026-12-11_08-14-24.jpg)
+![Wordle](lab10/screenshots/photo_2026-12-11_08-14-24.jpg)
 
 
 
@@ -22,7 +22,7 @@
 
 
 
-![Bootlegwordle](lab10\screenshots\photo_2026-12-11_08-20-59.jpg)
+![Bootlegwordle](lab10/screenshots/photo_2026-12-11_08-20-59.jpg)
 
 
 
@@ -52,7 +52,7 @@
 
 
 
-![Demonstration](lab10\screenshots\photo_2026-12-11_08-21-16.jpg)
+![Demonstration](lab10/screenshots/photo_2026-12-11_08-21-16.jpg)
 
 
 
