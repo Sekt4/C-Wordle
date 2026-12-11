@@ -31,7 +31,6 @@ static void cell(unsigned int letter, LetterState state) {
     }
     printf("[");
     word_print_letter(letter);
-    /* Symbols also distinguish states without terminal colors. */
     printf("%c]", state == CORRECT ? '+' : state == PRESENT ? '?' :
                    state == ABSENT ? '-' : ' ');
     if (colors) printf("\033[0m");
